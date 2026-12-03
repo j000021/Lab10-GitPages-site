@@ -1,14 +1,22 @@
 # Hello *again*!
 
-[Previous_page](https://j000021.github.io/Lab10-GitPages-site/)
 
-<div style="display: flex; align-items: flex-start; gap: 24px;">
-  <img src="images.jpg" alt="Snow Leopard Mei Mei" width="250" />
-  <div>
-    <h3>My Interests</h3>
-    <ul>
-      <li><b>Music & Guitar:</b> Playing guitar and listening to Death, Cream, Megadeth, Elliott Smith, Mazzy Star, The Cure, and The Smiths</li>
-      <li><b>Video Games:</b> The Binding of Isaac and Minecraft</li>
-    </ul>
-  </div>
-</div>
+[Previous_page](https://j000021.github.io/Lab10-GitPages-site/) 
+
+
+![Snow Leopard Mei Mei](images.jpg)
+
+
+### My Interests
+* **Guitar**
+* **Music (Artists & Bands):**
+  * Death
+  * Cream
+  * Megadeth
+  * Elliott Smith
+  * Mazzy Star
+  * The Cure
+  * The Smiths
+* **Video Games:**
+  * The Binding of Isaac
+  * Minecraft
